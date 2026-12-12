@@ -1,22 +1,34 @@
-This is a Kotlin Multiplatform project targeting Android, iOS, built with the [Kotlin Toolchain](https://kotlin-toolchain.org/dev/).
+# "TAK Signals” Plugin Used by Fire Department Assets to Signal Status
 
-- [/androidApp](./androidApp) contains the Android application.
-- [/iosApp](./iosApp) contains the iOS application.
-- [/shared](./shared) holds the code shared across your applications — Compose UI, business logic, and platform-specific implementations. [src](./shared/src) is for common code; the sibling `src@<platform>` folders (for example `src@android`) hold code compiled only for the platform named in the folder.
+    Proposed by:	Tom Olson
+    Firefighter, UAS Pilot,
+    Administrator for IT, TAK and Bridge4PS
+    Center Point Volunteer Fire Department
+    548 West Kelly
+    Center Point, Kerr County Texas
+    olson.tom.e.cpvfd-tx @ Bridge4PS
 
-The `kotlin` (macOS/Linux) and `kotlin.bat` (Windows) scripts in the project root are self-bootstrapping wrappers for the Kotlin Toolchain: they download the pinned toolchain version on first use, so no separate installation is required. Build the whole project with `./kotlin build`.
+## About the Author
 
-### Running
+The author is a former enterprise software architect that retired in 2020 with over twenty years of enterprise web-based application development experience supervising projects typically with multi-million dollar budgets in the energy, healthcare and insurance domains.  The author does not have experience in client software development in Java, Kotlin or Flutter and will initially rely upon AI Toolsets to jump start this development process.
 
-Use the run configurations provided by the run widget in your IDE's toolbar. You can also run each module from the command line:
+The author is a member of the Center Point Volunteer Fire Department located on the flood ravaged Guadalupe River.  He is the department’s Chief UAS Pilot, IT Manager, Bridge4PS and TAK Administrator working with the Texas Department of Public Safety’s TAK services group.
 
-- Android app: `./kotlin run -m androidApp`
-- iOS app: `./kotlin run -m iosApp`
+## Preamble
 
-### Testing
+This proposal will be written in a way to reflect the development focused on ATAK generally as a term for a TAK server client application.  Herein, ATAK means ATAK and TAK Aware, iTAK and other client applications.  Also, because of technology investments that we are making, I am focused on ATAK plugins.
 
-Run the project's tests with `./kotlin test`, or `./kotlin test -m <module>` for a single module.
+## Proposed Plugin Names
+* Signal(s)
+* TAK Signal(s)
+* Public Safety Signal(s)
 
----
 
-Learn more about [Kotlin Multiplatform](https://www.jetbrains.com/help/kotlin-multiplatform-dev/get-started.html), [Kotlin Toolchain](https://kotlin-toolchain.org/dev/), [Compose Multiplatform](https://kotlinlang.org/compose-multiplatform/).
+<img src="E:\Dev\ATAK\ATAK-Signals\Screenshots\Screenshot_20261212_133320.png"/>
+
+
+<img src=".\Screenshots\Screenshot_20261212_133320.png" alt="Screenshot"/>
+
+
+
+![](E:\Dev\ATAK\ATAK-Signals\Screenshots\Screenshot_20261212_133312.png)
