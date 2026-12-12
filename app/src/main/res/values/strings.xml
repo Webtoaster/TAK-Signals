@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TAK Signals</string>
+    <string name="app_desc">Fireground water-tender status and refill ETA signaling for ATAK</string>
+
+    <string name="tab_tender_ops">Tender Ops</string>
+    <string name="tab_ic_board">IC Board</string>
+    <string name="tab_profile">Profile</string>
+
+    <string name="section_tank_level">TANK WATER LEVEL</string>
+    <string name="section_eta_select">REFILL RETURN ETA (MINUTES)</string>
+    <string name="section_primary_actions">QUICK STATUS SIGNALS</string>
+
+    <string name="btn_depart_refill">DEPARTING FOR WATER (EMPTY)</string>
+    <string name="btn_inbound_full">INBOUND TO SCENE (FULL)</string>
+    <string name="btn_returned_full">RETURNED / ON SCENE (FULL)</string>
+    <string name="btn_supplying">SUPPLYING WATER</string>
+    <string name="btn_staged">STAGED ON SCENE</string>
+    <string name="btn_dumped">DUMPED ON SCENE (EMPTY)</string>
+    <string name="btn_delay_5m">+5 MIN DELAY</string>
+
+    <string name="btn_save_profile">SAVE TENDER PROFILE</string>
+    <string name="btn_pan_map">PAN MAP</string>
+    <string name="btn_ack_clear">ACK / ON SCENE</string>
+
+    <string name="toast_profile_saved">Tender profile saved</string>
+    <string name="toast_signal_sent">Signal broadcast: %1$s</string>
+</resources>

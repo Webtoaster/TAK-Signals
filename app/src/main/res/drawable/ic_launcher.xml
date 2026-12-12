@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Outer high-contrast fireground badge -->
+    <path
+        android:fillColor="#14181E"
+        android:pathData="M24,2 L44,12 L44,36 L24,46 L4,36 L4,12 Z" />
+    <path
+        android:strokeColor="#00A8E8"
+        android:strokeWidth="2.5"
+        android:pathData="M24,3 L43,12.5 L43,35.5 L24,45 L5,35.5 L5,12.5 Z" />
+    <!-- Water drop -->
+    <path
+        android:fillColor="#00A8E8"
+        android:pathData="M24,10 C24,10 14,22 14,29 C14,34.5 18.5,39 24,39 C29.5,39 34,34.5 34,29 C34,22 24,10 24,10 Z" />
+    <!-- Highlight stripe inside drop -->
+    <path
+        android:fillColor="#E0F7FF"
+        android:pathData="M20,25 C19,28 19.5,31.5 21.5,33.5 C20.5,30.5 20.5,27.5 21.5,25 Z" />
+</vector>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="signals_bg_dark">#14181E</color>
+    <color name="signals_surface">#1E252E</color>
+    <color name="signals_surface_alt">#26303C</color>
+    <color name="signals_border">#394656</color>
+
+    <color name="signals_text_primary">#F5F7FA</color>
+    <color name="signals_text_secondary">#B8C4D4</color>
+    <color name="signals_text_muted">#8A99AD</color>
+
+    <color name="signals_water_full">#0099E5</color>
+    <color name="signals_water_full_dark">#006FA8</color>
+    <color name="signals_return_green">#1B8E4B</color>
+    <color name="signals_amber">#D97706</color>
+    <color name="signals_alert_red">#C81E1E</color>
+    <color name="signals_stale_gray">#5A6573</color>
+    <color name="signals_neutral_btn">#2D3846</color>
+    <color name="signals_selected_btn">#0077B6</color>
+</resources>
