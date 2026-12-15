@@ -25,23 +25,23 @@ This proposal will be written in a way to reflect the development focused on ATA
 ## Screenshots
 ### TENDER PROFILE
 
-![](E:\Dev\ATAK\ATAK-Signals\Screenshots\Screenshot_20261212_133808.png)
+![Tender Profile 1](Screenshots/Screenshot_20261212_133808.png)
 
-![](E:\Dev\ATAK\ATAK-Signals\Screenshots\Screenshot_20261212_133439.png)
+![Tender Profile 2](Screenshots/Screenshot_20261212_133439.png)
 
 --------
 
 ### TENDER COMMUNICATIONS
-![](E:\Dev\ATAK\ATAK-Signals\Screenshots\Screenshot_20261212_133312.png)
+![Tender Communications 1](Screenshots/Screenshot_20261212_133312.png)
 
-![](E:\Dev\ATAK\ATAK-Signals\Screenshots\Screenshot_20261212_133320.png)
+![Tender Communications 2](Screenshots/Screenshot_20261212_133320.png)
 
-![](E:\Dev\ATAK\ATAK-Signals\Screenshots\Screenshot_20261212_133327.png)
+![Tender Communications 3](Screenshots/Screenshot_20261212_133327.png)
 
 --------
 
 ### INCIDENT COMMAND TOOLSET
-![](E:\Dev\ATAK\ATAK-Signals\Screenshots\Screenshot_20261212_133346.png)
+![Incident Command Toolset](Screenshots/Screenshot_20261212_133346.png)
 
 
 
